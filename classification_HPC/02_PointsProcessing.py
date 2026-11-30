@@ -59,7 +59,7 @@ elif SENSOR == 'PRISMA':
     RMV_BANDS = ['b1','b2','b66'] # bands to remove
 
 # --------------- (c) setup asset directories and define file names ---------------
-pwd = os.path.join(ROOT, SITE_FLDR, 'Mapping_Joanna')
+pwd = os.path.join(ROOT, SITE_FLDR, 'Mapping')
 
 # inputs
 roi_geometry = SITE_NAME+'_Shpfl.shp' # FILE for region of interest [SHAPEFILE]
