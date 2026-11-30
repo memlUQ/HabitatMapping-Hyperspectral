@@ -73,7 +73,7 @@ DW_BANDS = ['b1']#, 'b2', 'b3'] # define which bands to use: in the order [depth
 DW_BAND_NAMES = ['depth']#, 'slope', 'waves'] # define band names for physical layer
 
 # --------------- (c) setup asset directories and define file names ---------------
-pwd = os.path.join(ROOT, SITE_FLDR, 'Mapping_Joanna')
+pwd = os.path.join(ROOT, SITE_FLDR, 'Mapping')
 
 # inputs
 roi_geometry = SITE_NAME+'_Shpfl.shp' # FILE for region of interest [SHAPEFILE]
